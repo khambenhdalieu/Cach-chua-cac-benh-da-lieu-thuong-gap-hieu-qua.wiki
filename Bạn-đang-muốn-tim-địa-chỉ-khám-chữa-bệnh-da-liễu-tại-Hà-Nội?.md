@@ -1,0 +1,2 @@
+Để không phải mất thời gian và công sức của bạn cho việc tìm kiếm [địa chỉ khám da liễu](http://khambenhdalieu.org/dia-chi-phong-kham-da-lieu-tot-o-ha-noi-12WEF9Z8.html)tin cậy.
+Ở bài viết này chúng tôi xin giới thiệu: [TOP 5 địa chỉ khám da liễu ở Hà Nội](https://www.linkedin.com/pulse/top-5-ph%C3%B2ng-kh%C3%A1m-ch%E1%BB%AFa-b%E1%BB%87nh-da-li%E1%BB%85u-t%E1%BB%91t-uy-t%C3%ADn-t%E1%BA%A1i-h%C3%A0-n%E1%BB%99i-da-lieu/?published=t) giúp bạn có thể tham khảo và tìm dược địa chỉ phù hợp cho bản thân mình.
